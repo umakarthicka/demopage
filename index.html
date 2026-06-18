@@ -14,7 +14,7 @@
         font-family: Arial, sans-serif; 
     }
 
-    .login{
+    #login{
         background-color: white;
         border: 3px solid black;
         border-radius: 20px;
@@ -34,13 +34,13 @@
         padding: 8px;
     }
 
-    input[type="submit"]{
+    button{
         width: 100px;
         padding: 8px;
         cursor: pointer;
         background-color: rgb(164, 105, 135);
     }
-    input[type="submit"]:hover{
+    button:hover{
         background-color: white;
         
     }
@@ -55,17 +55,17 @@
 </style>
 </head>
 <body>
-<section class="login">
+<section id="login">
     <h2>Login Page</h2>
 
     <form>
         <label>Email:</label><br>
-        <input type="email" placeholder="Enter Email"><br><br>
+        <input id="email" type="email" placeholder="Enter Email"><br><br>
 
         <label>Password:</label><br>
-        <input type="password" placeholder="Enter Password"><br><br>
+        <input id="password" type="password" placeholder="Enter Password"><br><br>
 
-        <input type="submit" value="Login" >
+        <button type="button" onclick="login()">Login</button>
     </form><br>
      <table >
         <tr>
@@ -79,3 +79,15 @@
   </section>   
 </body>
 </html>
+<script>
+    function login(){
+         var email=document.getElementById("email").value
+    var password=document.getElementById("password").value
+         if(email == "" || password == "") {
+        alert("Please fill all fields");
+    } else {
+        alert("Login Successful");
+    }
+
+    }
+</script>

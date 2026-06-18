@@ -49,17 +49,33 @@
         <h2>Signup page</h2>
         <form>
             <label>Full Name:</label><br>
-            <input type="name" placeholder="Enter Your Name"><br><br>
+            <input id="name" type="name" placeholder="Enter Your Name"><br><br>
             <label>Email:</label><br>
-            <input type="email" placeholder="Enter Your Email"><br><br>
+            <input id="email" type="email" placeholder="Enter Your Email"><br><br>
             <label>Mobile Number:</label><br>
-            <input type="tel" placeholder="Enter Your Number" maxlength="10" pattern="[0-9]{10}" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required><br><br>
+            <input id="number" type="tel" placeholder="Enter Your Number" maxlength="10" pattern="[0-9]{10}" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required><br><br>
             <label>Password:</label><br>
-            <input type="password" placeholder="Enter Password"><br><br>
+            <input id="password" type="password" placeholder="Enter Password"><br><br>
             <label>Confirm Password</label><br>
-            <input type="password" placeholder="Enter Confirm Password"><br><br>
-            <input type="button" value="Signup">
+            <input id="confirmpassword" type="password" placeholder="Enter Confirm Password"><br><br>
+            <input type="button" value="Signup" onclick="signup()">
         </form>
         </section>
     </body>
 </html>
+<script>
+    function signup(){
+    var name=document.getElementById("name").value
+     var email=document.getElementById("email").value
+      var number=document.getElementById("number").value
+       var password=document.getElementById("password").value
+        var confirmpassword=document.getElementById("confirmpassword").value
+
+        if(name==""||email==""||number==""||password==""||confirmpassword==""){
+            alert("Pkease fill the form")
+        }
+        else{
+            alert("Signup Successfully")
+        }
+    }
+</script>
